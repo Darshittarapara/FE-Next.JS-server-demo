@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'https://be-next-js-server-demo.onrender.com/api',
+  baseURL: process.env.API_URL as string,
   timeout: 10000,
   headers: {
     'Content-Type': 'application/json',
